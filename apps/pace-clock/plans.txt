@@ -1,6 +1,29 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
+# Back Squat 6x6 @ 225 · 2:00 rest
+cap 23:00
+goal 6 x 6 @ 225
+0:30  W1  Bar x10 // easy, open up the hips
+2:30  W1  Rest // load 135
+2:50  W2  135 x5
+4:50  W2  Rest // load 185
+5:05  W3  185 x3
+7:05  W3  Rest // load 205
+7:15  W4  205 x2
+9:15  W4  Rest // load 225
+9:45  S1  225 x6 // brace, back feel check
+11:45  S1  Rest
+12:15  S2  225 x6
+14:15  S2  Rest
+14:45  S3  225 x6
+16:45  S3  Rest
+17:15  S4  225 x6 // back talks? drop to 205
+19:15  S4  Rest
+19:45  S5  225 x6
+21:45  S5  Rest
+22:15  S6  225 x6 // last one
+---
 # Ab Szn · 7 RFT · 18:05
 cap 21:00
 goal 18:05
