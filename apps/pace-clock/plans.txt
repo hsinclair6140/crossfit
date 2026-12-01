@@ -1,6 +1,21 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
+# Chipper · 100 DU / 60 WBS / 40 PC 135 / 20 SHSPU · 11:45
+cap 20:00
+goal 11:45
+0:40  DU  50 Double-Unders // big set, relaxed
+1:15  DU  50 Double-Unders // 30, breath, 20
+2:00  WBS  20 Wall Balls // UB, 20 lb
+2:50  WBS  20 Wall Balls // 15 + 5, short break
+3:45  WBS  20 Wall Balls // 10 / 10
+5:00  PC  15 Power Cleans // 5 / 5 / 5 TNG
+6:30  PC  15 Power Cleans // 5s or fast singles
+7:45  PC  10 Power Cleans // fast singles, don't sit
+8:45  HSPU  7 SHSPU // 4 / 3
+10:15  HSPU  7 SHSPU // 4 / 3, kip off nothing
+11:45  HSPU  6 SHSPU // 3 / 3, finish
+---
 # Back Squat 6x6 @ 225 · 2:00 rest
 cap 23:00
 goal 6 x 6 @ 225
