@@ -1,6 +1,74 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
+# Banded Deadlift Speed 6x2 @ 255 · 1:00 rest
+cap 11:00
+goal 6 x 2 @ 255
+0:20  W1  135 x3 // band on, fast
+1:20  W1  Rest // load 185
+1:35  W2  185 x2 // band on, fast
+2:35  W2  Rest // load 225
+2:50  W3  225 x2 // band on, fast
+3:50  W3  Rest // load 255
+4:05  S1  255 x2 // brace, reset, MAX speed
+5:05  S1  Rest
+5:20  S2  255 x2 // reset each rep, fast
+6:20  S2  Rest
+6:35  S3  255 x2 // reset each rep, fast
+7:35  S3  Rest
+7:50  S4  255 x2 // back talks? drop to 225
+8:50  S4  Rest
+9:05  S5  255 x2 // reset each rep, fast
+10:05  S5  Rest
+10:20  S6  255 x2 // last one
+---
+# Ab Szn AMRAP 30 · 2:20 rounds + 0:30 rest · 10+ rounds
+cap 30:00
+goal 10 rounds + 20
+0:40  R1  15 GHDSU // to parallel, steady, don't sprint
+1:25  R1  5 Wall Walks // nose near wall
+2:20  R1  200m Run // smooth, not a sprint
+2:50  R1  Rest // 0:30, walk to GHD
+3:30  R2  15 GHDSU // to parallel, steady
+4:15  R2  5 Wall Walks // nose near wall
+5:10  R2  200m Run // smooth, not a sprint
+5:40  R2  Rest // 0:30, walk to GHD
+6:20  R3  15 GHDSU // to parallel, steady
+7:05  R3  5 Wall Walks // nose near wall
+8:00  R3  200m Run // smooth, not a sprint
+8:30  R3  Rest // 0:30, walk to GHD
+9:10  R4  15 GHDSU // to parallel, steady
+9:55  R4  5 Wall Walks // nose near wall
+10:50  R4  200m Run // smooth, not a sprint
+11:20  R4  Rest // 0:30, walk to GHD
+12:00  R5  15 GHDSU // to parallel, steady
+12:45  R5  5 Wall Walks // nose near wall
+13:40  R5  200m Run // checkpoint, halfway
+14:10  R5  Rest // 0:30, walk to GHD
+14:50  R6  15 GHDSU // to parallel, steady
+15:35  R6  5 Wall Walks // nose near wall
+16:30  R6  200m Run // smooth, not a sprint
+17:00  R6  Rest // 0:30, walk to GHD
+17:40  R7  15 GHDSU // to parallel, steady
+18:25  R7  5 Wall Walks // nose near wall
+19:20  R7  200m Run // smooth, not a sprint
+19:50  R7  Rest // 0:30, walk to GHD
+20:30  R8  15 GHDSU // to parallel, steady
+21:15  R8  5 Wall Walks // nose near wall
+22:10  R8  200m Run // smooth, not a sprint
+22:40  R8  Rest // 0:30, walk to GHD
+23:20  R9  15 GHDSU // to parallel, steady
+24:05  R9  5 Wall Walks // nose near wall
+25:00  R9  200m Run // smooth, not a sprint
+25:30  R9  Rest // 0:30, walk to GHD
+26:10  R10  15 GHDSU // to parallel, steady
+26:55  R10  5 Wall Walks // nose near wall
+27:50  R10  200m Run // smooth, not a sprint
+28:20  R10  Rest // 0:30, walk to GHD
+29:00  R11  15 GHDSU // push now
+29:45  R11  5 Wall Walks // empty the tank
+30:00  R11  200m Run // go
+---
 # Chipper · 100 DU / 60 WBS / 40 PC 135 / 20 SHSPU · 11:45
 cap 20:00
 goal 11:45
