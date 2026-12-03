@@ -1,27 +1,6 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
-# Banded Deadlift Speed 6x2 @ 255 · 1:00 rest
-cap 11:00
-goal 6 x 2 @ 255
-0:20  W1  135 x3 // band on, fast
-1:20  W1  Rest // load 185
-1:35  W2  185 x2 // band on, fast
-2:35  W2  Rest // load 225
-2:50  W3  225 x2 // band on, fast
-3:50  W3  Rest // load 255
-4:05  S1  255 x2 // brace, reset, MAX speed
-5:05  S1  Rest
-5:20  S2  255 x2 // reset each rep, fast
-6:20  S2  Rest
-6:35  S3  255 x2 // reset each rep, fast
-7:35  S3  Rest
-7:50  S4  255 x2 // back talks? drop to 225
-8:50  S4  Rest
-9:05  S5  255 x2 // reset each rep, fast
-10:05  S5  Rest
-10:20  S6  255 x2 // last one
----
 # Ab Szn AMRAP 30 · 2:20 rounds + 0:30 rest · 10+ rounds
 cap 30:00
 goal 10 rounds + 20
@@ -68,6 +47,27 @@ goal 10 rounds + 20
 29:00  R11  15 GHDSU // push now
 29:45  R11  5 Wall Walks // empty the tank
 30:00  R11  200m Run // go
+---
+# Banded Deadlift Speed 6x2 @ 255 · 1:00 rest
+cap 11:00
+goal 6 x 2 @ 255
+0:20  W1  135 x3 // band on, fast
+1:20  W1  Rest // load 185
+1:35  W2  185 x2 // band on, fast
+2:35  W2  Rest // load 225
+2:50  W3  225 x2 // band on, fast
+3:50  W3  Rest // load 255
+4:05  S1  255 x2 // brace, reset, MAX speed
+5:05  S1  Rest
+5:20  S2  255 x2 // reset each rep, fast
+6:20  S2  Rest
+6:35  S3  255 x2 // reset each rep, fast
+7:35  S3  Rest
+7:50  S4  255 x2 // back talks? drop to 225
+8:50  S4  Rest
+9:05  S5  255 x2 // reset each rep, fast
+10:05  S5  Rest
+10:20  S6  255 x2 // last one
 ---
 # Chipper · 100 DU / 60 WBS / 40 PC 135 / 20 SHSPU · 11:45
 cap 20:00
