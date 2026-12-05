@@ -10,20 +10,16 @@ goal bike 0:40, cleans done 3:50
 1:00  135  Squat Clean 2/5 // drop, pick up
 1:05  135  Squat Clean 3/5 // drop, pick up
 1:10  135  Squat Clean 4/5 // drop, pick up
-1:15  135  Squat Clean 5/5 // then change to 155
-1:27  Change  Plates to 155 // +10s, collars on
-1:32  155  Squat Clean 1/4 // every 0:10
-1:42  155  Squat Clean 2/4 // every 0:10
-1:52  155  Squat Clean 3/4 // every 0:10
-2:02  155  Squat Clean 4/4 // then change to 185
-2:14  Change  Plates to 185 // +15s
-2:19  185  Squat Clean 1/3 // every 0:16
-2:35  185  Squat Clean 2/3 // every 0:16
-2:51  185  Squat Clean 3/3 // then change to 205
-3:03  Change  Plates to 205 // +10s
-3:08  205  Squat Clean 1/2 // 0:22 gap
-3:30  205  Squat Clean 2/2 // then change to 225
-3:42  Change  Plates to 225 // +10s
+1:15  135  Squat Clean 5/5 // walk to 155 bar
+1:23  155  Squat Clean 1/4 // every 0:15
+1:38  155  Squat Clean 2/4 // every 0:15
+1:53  155  Squat Clean 3/4 // every 0:15
+2:08  155  Squat Clean 4/4 // walk to 185 bar
+2:16  185  Squat Clean 1/3 // every 0:22
+2:38  185  Squat Clean 2/3 // every 0:22
+3:00  185  Squat Clean 3/3 // walk to 205 bar
+3:08  205  Squat Clean 1/2 // 0:30 gap
+3:38  205  Squat Clean 2/2 // walk to 225 bar
 3:50  225  Squat Clean 1/1 // breathe, set back, stand it up
 ---
 # Santa's Sleigh cleans · 15 singles by 3:30
