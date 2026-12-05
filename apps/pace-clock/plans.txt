@@ -1,6 +1,29 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
+# Santa's Sleigh cleans · 15 singles by 3:00
+cap 3:00
+goal 15 squat cleans by 3:00
+0:05  135  Squat Clean 1/5 // drop, pick up
+0:10  135  Squat Clean 2/5 // drop, pick up
+0:15  135  Squat Clean 3/5 // drop, pick up
+0:20  135  Squat Clean 4/5 // drop, pick up
+0:25  135  Squat Clean 5/5 // then change to 155
+0:37  Change  Plates to 155 // +10s, collars on
+0:42  155  Squat Clean 1/4 // every 0:10
+0:52  155  Squat Clean 2/4 // every 0:10
+1:02  155  Squat Clean 3/4 // every 0:10
+1:12  155  Squat Clean 4/4 // then change to 185
+1:24  Change  Plates to 185 // +15s
+1:29  185  Squat Clean 1/3 // every 0:16
+1:45  185  Squat Clean 2/3 // every 0:16
+2:01  185  Squat Clean 3/3 // then change to 205
+2:13  Change  Plates to 205 // +10s
+2:18  205  Squat Clean 1/2 // 0:22 gap
+2:40  205  Squat Clean 2/2 // then change to 225
+2:52  Change  Plates to 225 // +10s
+3:00  225  Squat Clean 1/1 // breathe, set back, stand it up
+---
 # Santa's Sleigh cleans · 15 singles by 3:30
 cap 3:30
 goal 15 squat cleans by 3:30
