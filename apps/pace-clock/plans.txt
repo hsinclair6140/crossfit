@@ -1,28 +1,27 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
-# C&J EMOM 12 @ 195 · barbell warm-up + knee pause
-cap 21:00
+# C&J EMOM 12 @ 195 · barbell ramp + knee pause
+cap 19:30
 goal 12/12 at 195, still knee pause
-1:00  95  3 C&J w/ knee pause // positions
-2:00  115  3 C&J w/ knee pause // still at the knee
-3:00  135  2 C&J w/ knee pause // eyes forward in dip
-4:30  155  1 C&J w/ knee pause // shoulders over bar
-6:00  175  1 C&J w/ knee pause // arms long
-7:30  185  1 C&J w/ knee pause // last week's top weight
-9:00  195  Load 195, chalk // EMOM starts at 9:00
-10:00  Min1  C&J 195 // still at knee, no sit back
-11:00  Min2  C&J 195 // eyes forward, normal dip
-12:00  Min3  C&J 195 // shins vertical at pause
-13:00  Min4  C&J 195 // arms long
-14:00  Min5  C&J 195 // eyes forward
-15:00  Min6  C&J 195 // halfway; slipping? go 190
-16:00  Min7  C&J 195 // still at knee
-17:00  Min8  C&J 195 // shoulders over bar
-18:00  Min9  C&J 195 // eyes forward
-19:00  Min10  C&J 195 // arms long
-20:00  Min11  C&J 195 // still at knee
-21:00  Min12  C&J 195 // last one, make it pretty
+1:00  95  3 C&J w/ knee pause // 50% of 195, positions
+2:00  125  2 C&J w/ knee pause // 65%, still at the knee
+3:15  145  1 C&J w/ knee pause // 75%, eyes forward in dip
+4:30  165  1 C&J w/ knee pause // 85%, shoulders over bar
+6:00  180  1 C&J w/ knee pause // 92%, arms long
+7:30  195  Load 195, chalk // EMOM starts at 7:30
+8:30  Min1  C&J 195 // still at knee, no sit back
+9:30  Min2  C&J 195 // eyes forward, normal dip
+10:30  Min3  C&J 195 // shins vertical at pause
+11:30  Min4  C&J 195 // arms long
+12:30  Min5  C&J 195 // eyes forward
+13:30  Min6  C&J 195 // halfway; slipping? go 190
+14:30  Min7  C&J 195 // still at knee
+15:30  Min8  C&J 195 // shoulders over bar
+16:30  Min9  C&J 195 // eyes forward
+17:30  Min10  C&J 195 // arms long
+18:30  Min11  C&J 195 // still at knee
+19:30  Min12  C&J 195 // last one, make it pretty
 ---
 # Santa's Sleigh · 15 cal bike + 15 cleans by 3:50
 cap 3:50
