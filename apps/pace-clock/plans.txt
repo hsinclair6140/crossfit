@@ -1,6 +1,27 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
+# RMU + ergs · 3 sets · 6+ RMU each
+cap 9:15
+goal 6+ UB RMU per set
+0:30  R1  10 Cal Row // push it, ~1200+ cal/hr
+0:40  R1  To the ski // fast transition
+1:10  R1  8 Cal Ski // push it
+1:25  R1  Rest 0:15 // walk to rings, chalk
+1:45  R1  Max UB RMU // long tight arch, arms long
+3:45  R1  Rest 2:00 // back to rower at 3:45
+4:15  R2  10 Cal Row // push it
+4:25  R2  To the ski // fast transition
+4:55  R2  8 Cal Ski // push it
+5:10  R2  Rest 0:15 // walk to rings, chalk
+5:30  R2  Max UB RMU // long tight arch, arms long
+7:30  R2  Rest 2:00 // back to rower at 7:30
+8:00  R3  10 Cal Row // push it
+8:10  R3  To the ski // fast transition
+8:40  R3  8 Cal Ski // push it
+8:55  R3  Rest 0:15 // walk to rings, chalk
+9:15  R3  Max UB RMU // empty the tank
+---
 # C&J EMOM 12 @ 195 · barbell ramp + knee pause
 cap 19:30
 goal 12/12 at 195, still knee pause
