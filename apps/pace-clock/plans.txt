@@ -1,6 +1,39 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
+# C&J EMOM 12 @ 195 · warm-up + knee pause
+cap 28:00
+goal 12/12 at 195, still knee pause
+0:30  Erg  Easy pace // build every 30s
+1:00  Erg  Moderate // build
+1:30  Erg  Strong // build
+2:00  Erg  Hard // last push
+2:30  Mob  To the mat // grab PVC
+3:30  Mob  Spiderman Stretch :30/side // breathe into it
+4:15  Mob  10 Squat to Stands
+5:00  Mob  10 Squat and Reach // 5/side
+6:00  Mob  Kneeling Wrist Stretch 1:00
+6:45  Mob  10 Pushups to Down Dog
+7:15  Mob  10 PVC Pass Throughs
+8:30  Bar  Empty bar: 5 muscle clean, 5 FS, 3 jerk // positions
+10:00  135  2 C&J w/ knee pause // still at the knee
+11:30  155  1 C&J w/ knee pause // eyes forward in dip
+13:00  175  1 C&J w/ knee pause // shoulders over bar
+14:30  185  1 C&J w/ knee pause // last week's top weight
+16:00  195  Load 195, chalk // EMOM starts at 16:00
+17:00  Min1  C&J 195 // still at knee, no sit back
+18:00  Min2  C&J 195 // eyes forward, normal dip
+19:00  Min3  C&J 195 // shins vertical at pause
+20:00  Min4  C&J 195 // arms long
+21:00  Min5  C&J 195 // eyes forward
+22:00  Min6  C&J 195 // halfway; slipping? go 190
+23:00  Min7  C&J 195 // still at knee
+24:00  Min8  C&J 195 // shoulders over bar
+25:00  Min9  C&J 195 // eyes forward
+26:00  Min10  C&J 195 // arms long
+27:00  Min11  C&J 195 // still at knee
+28:00  Min12  C&J 195 // last one, make it pretty
+---
 # Santa's Sleigh · 15 cal bike + 15 cleans by 3:50
 cap 3:50
 goal bike 0:40, cleans done 3:50
