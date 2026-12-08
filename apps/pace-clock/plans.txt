@@ -1,6 +1,29 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
+# Ab Szn · 5 x 2:00 on, 1:30 off · max air run
+cap 16:00
+goal on the run by 1:10 every round, ~0.15 mi
+0:38  R1  18 GHDSU // to parallel, steady rhythm
+1:10  R1  4 Wall Walks // tight, then go run
+2:00  R1  Max Air Run // fast but smooth, ~0.15 mi
+3:30  Rest  Rest 1:30 // walk back to GHD
+4:08  R2  18 GHDSU // to parallel, steady rhythm
+4:40  R2  4 Wall Walks // tight, then go run
+5:30  R2  Max Air Run // fast but smooth, ~0.15 mi
+7:00  Rest  Rest 1:30 // walk back to GHD
+7:38  R3  18 GHDSU // to parallel, steady rhythm
+8:10  R3  4 Wall Walks // tight, then go run
+9:00  R3  Max Air Run // fast but smooth, ~0.15 mi
+10:30  Rest  Rest 1:30 // walk back to GHD
+11:08  R4  18 GHDSU // to parallel, steady rhythm
+11:40  R4  4 Wall Walks // tight, then go run
+12:30  R4  Max Air Run // fast but smooth, ~0.15 mi
+14:00  Rest  Rest 1:30 // walk back to GHD
+14:38  R5  18 GHDSU // to parallel, steady rhythm
+15:10  R5  4 Wall Walks // tight, then go run
+16:00  R5  Max Air Run // fast but smooth, ~0.15 mi
+---
 # Pause back squat 1RM · 10 s pause in the hole
 cap 19:00
 goal 265 solid, 275-285 if it flies
