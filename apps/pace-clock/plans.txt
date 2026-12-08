@@ -1,6 +1,18 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
+# Pause back squat 1RM · 10 s pause in the hole
+cap 19:00
+goal 265 solid, 275-285 if it flies
+1:00  Ramp  135 lb x 3 // no pause, groove
+3:00  Ramp  175 lb x 2 // 10 s pause on last rep
+5:00  Ramp  205 lb x 1 // 10 s pause, brace
+7:30  Ramp  225 lb x 1 // 10 s pause, stay tight
+10:00  Ramp  245 lb x 1 // 10 s pause, chest up
+13:00  Heavy  265 lb x 1 // 10 s pause, target single
+16:00  Heavy  275 lb x 1 // only if 265 moved well
+19:00  Heavy  285 lb x 1 // only if 275 was fast; back first
+---
 # Strict press from forehead 5x3 @ 120 · barbell ramp
 cap 15:30
 goal 5x3 at 120 (125 sets 4-5 if fast)
