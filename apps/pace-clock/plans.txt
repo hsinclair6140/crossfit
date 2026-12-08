@@ -4,11 +4,11 @@
 # Strict press from forehead 5x3 @ 120 · barbell ramp
 cap 15:30
 goal 5x3 at 120 (125 sets 4-5 if fast)
-1:00  65  3 reps // 40%, jerk up, slow lower, press
-2:00  80  2 reps // 50%, head through early
-3:00  90  1 rep // 60%, 3s lower to forehead
-4:00  100  1 rep // 65%, ribs down, no arch
-5:00  110  1 rep // 70%, then load 120
+1:00  65  3 reps // ~55% of 120, jerk up, slow lower, press
+2:00  80  2 reps // 65%, head through early
+3:00  90  1 rep // 75%, 3s lower to forehead
+4:00  100  1 rep // 85%, ribs down, no arch
+5:00  110  1 rep // 92%, then load 120
 6:00  120  Load 120, chalk // set 1 at 6:00
 6:30  Set1  3 @ 120 // jerk, 3s lower, press
 8:15  Rest  Rest 1:45 // set 2 at 8:15
