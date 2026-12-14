@@ -1,6 +1,28 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
+# Squat clean + split jerk EMOM 12 @ 210 (85% of 245)
+cap 19:00
+goal 12/12 at 210, drop to 205 if loose
+1:00  Ramp  105 lb x 3 // loaded at knee, straight up
+2:00  Ramp  135 lb x 2 // big leg drive
+3:00  Ramp  160 lb x 1 // big shrug under
+4:30  Ramp  180 lb x 1 // stay behind the line
+6:00  Ramp  195 lb x 1 // eyes forward in dip
+7:00  Load  Load 210 lb, chalk // EMOM starts at 7:00
+8:00  E1  210 lb x 1 // straight up, big shrug
+9:00  E2  210 lb x 1 // big leg drive
+10:00  E3  210 lb x 1 // stay behind the line
+11:00  E4  210 lb x 1 // eyes forward in dip
+12:00  E5  210 lb x 1 // straight up, big shrug
+13:00  E6  210 lb x 1 // big leg drive
+14:00  E7  210 lb x 1 // stay behind the line
+15:00  E8  210 lb x 1 // eyes forward in dip
+16:00  E9  210 lb x 1 // straight up, big shrug
+17:00  E10  210 lb x 1 // big leg drive
+18:00  E11  210 lb x 1 // stay behind the line
+19:00  E12  210 lb x 1 // eyes forward in dip
+---
 # Ab Szn · 5 x 2:00 on, 1:30 off · max air run
 cap 16:00
 goal on the run by 1:10 every round, ~0.15 mi
