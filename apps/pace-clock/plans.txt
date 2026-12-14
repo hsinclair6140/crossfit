@@ -1,6 +1,26 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
+# AMRAP 12 · 200m ski / 10 pushups / 3 RMU · 2:20 rounds
+cap 12:00
+goal 5 rounds + ski (coach: 4+)
+0:55  R1  200m Ski // ~2:05/500m, ~1000 cal/hr
+1:25  R1  10 Pushups // hollow, elbows tight
+2:20  R1  3 RMU // head up, long arch; singles ok
+3:15  R2  200m Ski // ~2:05/500m, ~1000 cal/hr
+3:45  R2  10 Pushups // hollow, elbows tight
+4:40  R2  3 RMU // head up, long arch; singles ok
+5:35  R3  200m Ski // ~2:05/500m, ~1000 cal/hr
+6:05  R3  10 Pushups // hollow, elbows tight
+7:00  R3  3 RMU // head up, long arch; singles ok
+7:55  R4  200m Ski // ~2:05/500m, ~1000 cal/hr
+8:25  R4  10 Pushups // hollow, elbows tight
+9:20  R4  3 RMU // head up, long arch; singles ok
+10:15  R5  200m Ski // ~2:05/500m, ~1000 cal/hr
+10:45  R5  10 Pushups // hollow, elbows tight
+11:40  R5  3 RMU // head up, long arch; singles ok
+12:00  R6  200m Ski // empty the tank
+---
 # Squat clean + split jerk EMOM 12 @ 210 (85% of 245)
 cap 19:00
 goal 12/12 at 210, drop to 205 if loose
