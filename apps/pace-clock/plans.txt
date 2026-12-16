@@ -1,6 +1,20 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
+# Strict press from forehead 5 x 3 @ 130 (84% of 155)
+cap 14:00
+goal 5 x 3 at 130, drop to 125 if shoulders flare
+1:00  Ramp  65 lb x 3 // jerk up, lower slow to forehead
+2:00  Ramp  85 lb x 2 // head through at the top
+3:00  Ramp  100 lb x 1 // ribs down, no back arch
+4:00  Ramp  110 lb x 1 // slow lower to forehead
+5:00  Ramp  120 lb x 1 // last ramp
+6:00  S1  130 lb x 3 // jerk to lockout, lower slow
+8:00  S2  130 lb x 3 // press from forehead
+10:00  S3  130 lb x 3 // head through early
+12:00  S4  130 lb x 3 // ribs down, no back arch
+14:00  S5  130 lb x 3 // last set
+---
 # Deadlift 2RM build, dead stop reps, 12:00 cap · target 365
 cap 12:00
 goal 2 @ 365, 385 if 365 moves fast
