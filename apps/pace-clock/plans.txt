@@ -1,6 +1,30 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
+# Ab Szn · on the 5:00 x 4 · 25 GHDSU/round
+cap 20:00
+goal GHD by 3:30 every round, 25+ GHDSU (30+ in R4)
+0:55  R1  200m Air Run // smooth, not a sprint
+1:45  R1  5 Wall Walks // chest to wall, tight
+2:40  R1  200m Air Run // same pace
+3:30  R1  5 Wall Walks // on GHD by 3:30
+5:00  R1  Max GHDSU // sets of ~10, 25 total
+5:55  R2  200m Air Run // smooth, not a sprint
+6:45  R2  5 Wall Walks // chest to wall, tight
+7:40  R2  200m Air Run // same pace
+8:30  R2  5 Wall Walks // on GHD by 8:30
+10:00  R2  Max GHDSU // sets of ~10, 25 total
+10:55  R3  200m Air Run // smooth, not a sprint
+11:45  R3  5 Wall Walks // chest to wall, tight
+12:40  R3  200m Air Run // same pace
+13:30  R3  5 Wall Walks // on GHD by 13:30
+15:00  R3  Max GHDSU // sets of ~10, 25 total
+15:55  R4  200m Air Run // smooth, not a sprint
+16:45  R4  5 Wall Walks // chest to wall, tight
+17:40  R4  200m Air Run // same pace
+18:30  R4  5 Wall Walks // on GHD by 18:30
+20:00  R4  Max GHDSU // empty the tank
+---
 # Banded back squat (speed) 5 x 3 @ 195, 3 s down, fast up
 cap 13:00
 goal 5 x 3 at 195, 205 on sets 4-5 if bar speed stays fast
