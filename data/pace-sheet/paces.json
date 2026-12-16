@@ -32,7 +32,7 @@
   "category": "Engine",
   "maxUB": null,
   "movement": "Row (calories)",
-  "notes": "Sprint from Triangle 1:00 machine rounds, about 15-17 cal per minute (Oct 2024, Jan 2025).",
+  "notes": "Hard 18/min = 1100 cal/hr held in FOTC Qualifier Wk2 (2026-10-09, 15-cal rows in an 11-min RFT). Sprint 20/min = ~1200-1300 cal/hr on 10-cal bursts between RMU (2026-11-09); that pace hurt the RMU after it. 2026-12-07: 10-cal bursts at 1200 cal/hr (20/min) felt between moderate and hard, closer to moderate (3 sets, ~2:00+ rest). Older: 15-17/min from Triangle 1:00 rounds (Oct 2024, Jan 2025).",
   "order": 1,
   "setPlan": "",
   "tiers": {
@@ -41,20 +41,20 @@
     "value": 11
    },
    "hard": {
-    "source": "estimated",
-    "value": 15
+    "source": "stated",
+    "value": 18
    },
    "moderate": {
     "source": "estimated",
     "value": 13
    },
    "sprint": {
-    "source": "derived",
-    "value": 17
+    "source": "stated",
+    "value": 20
    }
   },
   "unit": "cal/min",
-  "updated": "2026-10-03",
+  "updated": "2026-12-07",
   "id": "row-cal"
  },
  {
@@ -119,7 +119,7 @@
   "category": "Engine",
   "maxUB": null,
   "movement": "Ski erg",
-  "notes": "Hard from 100 cal for time in 5:33, 18/min (Sep 2025). Sprint from 3x30 cal in 1:32-1:34 (Sep 2025).",
+  "notes": "Hard from 100 cal for time in 5:33, 18/min (Sep 2025). Sprint from 3x30 cal in 1:32-1:34 (Sep 2025). 2026-12-07: 8-cal bursts at 1000 cal/hr (16.7/min) felt between moderate and hard, closer to moderate (right after a 10-cal row at 1200/hr).",
   "order": 4,
   "setPlan": "",
   "tiers": {
@@ -141,7 +141,7 @@
    }
   },
   "unit": "cal/min",
-  "updated": "2026-10-03",
+  "updated": "2026-12-07",
   "id": "ski-erg"
  },
  {
@@ -433,5 +433,92 @@
   "unit": "sec/rep",
   "updated": "2026-10-09",
   "id": "db-hang-snatch-50"
+ },
+ {
+  "category": "Running",
+  "maxUB": null,
+  "movement": "Air runner",
+  "notes": "Moderate from Ab Szn on the 5:00 x 4 (2026-12-16): about 1:00 per 200 m, repeated 8 times between wall walks. Other tiers are estimates.",
+  "order": 15,
+  "setPlan": "",
+  "tiers": {
+   "easy": {
+    "source": "estimated",
+    "value": 135
+   },
+   "hard": {
+    "source": "estimated",
+    "value": 108
+   },
+   "moderate": {
+    "source": "stated",
+    "value": 120
+   },
+   "sprint": {
+    "source": "estimated",
+    "value": 95
+   }
+  },
+  "unit": "sec/400m",
+  "updated": "2026-12-16",
+  "id": "air-run"
+ },
+ {
+  "category": "Gymnastics & bodyweight",
+  "maxUB": null,
+  "movement": "GHD sit-up",
+  "notes": "Moderate from Ab Szn 5:00 x 4 (2026-12-16): 21 per round in about 1:15 of GHD time, rounds 1-3. Hard from 18 GHDSU in about 0:38 (2026-12-08 plan, met). R4 33 at a slower pace with ~2:00 available.",
+  "order": 16,
+  "setPlan": "Sets of ~10",
+  "tiers": {
+   "easy": {
+    "source": "estimated",
+    "value": 4
+   },
+   "hard": {
+    "source": "derived",
+    "value": 2.2
+   },
+   "moderate": {
+    "source": "derived",
+    "value": 3.5
+   },
+   "sprint": {
+    "source": "estimated",
+    "value": 1.8
+   }
+  },
+  "unit": "sec/rep",
+  "updated": "2026-12-16",
+  "id": "ghd-situp"
+ },
+ {
+  "category": "Gymnastics & bodyweight",
+  "maxUB": null,
+  "movement": "Wall walk",
+  "notes": "2026-12-16 Ab Szn: rounds 1-3 as singles with ~2 breaths at the bottom, round 4 both sets of 5 unbroken, which freed much more time for the next piece. Unbroken sets of 5 are doable under fatigue. Times not recorded; tiers estimated.",
+  "order": 17,
+  "setPlan": "5 unbroken",
+  "tiers": {
+   "easy": {
+    "source": "estimated",
+    "value": 11
+   },
+   "hard": {
+    "source": "estimated",
+    "value": 7
+   },
+   "moderate": {
+    "source": "estimated",
+    "value": 9
+   },
+   "sprint": {
+    "source": "estimated",
+    "value": 6
+   }
+  },
+  "unit": "sec/rep",
+  "updated": "2026-12-16",
+  "id": "wall-walk"
  }
 ]

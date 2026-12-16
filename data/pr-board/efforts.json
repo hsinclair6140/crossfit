@@ -1246,5 +1246,41 @@
   "source": "Heath",
   "unit": "lb",
   "id": "e-2026-11-30-ngbench3"
+ },
+ {
+  "better": "higher",
+  "date": "2026-12-08",
+  "kind": "lift",
+  "movement": "Pause back squat (10 s)",
+  "note": "Full 10 s pause in the bottom. 245 felt heavy; missed 265. First on the board.",
+  "rm": 1,
+  "score": 245,
+  "source": "JAK 2026 C1 W5 Tue",
+  "unit": "lb",
+  "id": "e-2026-12-08-pausebs1"
+ },
+ {
+  "better": "higher",
+  "date": "2026-12-12",
+  "kind": "lift",
+  "movement": "Squat clean",
+  "note": "Holiday Havoc competition clean ladder (after 15 cal bike + 135/155/185/205/225 singles). Matched his all-time PR of 265 under high fatigue.",
+  "rm": 1,
+  "score": 265,
+  "source": "Holiday Havoc comp",
+  "unit": "lb",
+  "id": "e-2026-12-12-sqclean1"
+ },
+ {
+  "better": "higher",
+  "date": "2026-12-16",
+  "kind": "lift",
+  "movement": "Strict press from forehead",
+  "note": "5x3 @ 130 (84% of 155 ref), felt good",
+  "rm": 3,
+  "score": 130,
+  "source": "JAK 2026 C1 W6",
+  "unit": "lb",
+  "id": "e-2026-12-16-sp-forehead"
  }
 ]
