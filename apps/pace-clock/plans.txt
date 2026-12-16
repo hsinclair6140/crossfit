@@ -1,6 +1,18 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
+# Banded back squat (speed) 5 x 3 @ 195, 3 s down, fast up
+cap 13:00
+goal 5 x 3 at 195, 205 on sets 4-5 if bar speed stays fast
+1:00  Ramp  95 lb x 3 // 3 s down, fast up
+2:00  Ramp  135 lb x 2 // band on from here
+3:00  Ramp  165 lb x 1 // brace, explode up
+5:00  S1  195 lb x 3, 3 s down // AFAP up
+7:00  S2  195 lb x 3, 3 s down // AFAP up
+9:00  S3  195 lb x 3, 3 s down // AFAP up
+11:00  S4  195 lb x 3, 3 s down // 205 if fast
+13:00  S5  195 lb x 3, 3 s down // 205 if fast
+---
 # Strict press from forehead 5 x 3 @ 130 (84% of 155)
 cap 14:00
 goal 5 x 3 at 130, drop to 125 if shoulders flare
