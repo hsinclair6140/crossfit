@@ -1,6 +1,18 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
+# Deadlift 2RM build, dead stop reps, 12:00 cap · target 365
+cap 12:00
+goal 2 @ 365, 385 if 365 moves fast
+1:00  Ramp  185 lb x 3 // dead stop, reset each rep
+2:30  Ramp  235 lb x 2 // brace, slack out of bar
+4:00  Build  275 lb x 2 // push the floor away
+5:30  Build  315 lb x 2 // lats tight, bar on legs
+7:00  Build  345 lb x 2 // full reset on the floor
+9:00  Target  365 lb x 2 // the 2RM target
+11:00  Stretch  385 lb x 2 // only if 365 was fast; else 375
+12:00  Done  Cap // last attempt must start by here
+---
 # Ab Szn · on the 5:00 x 4 · 25 GHDSU/round
 cap 20:00
 goal GHD by 3:30 every round, 25+ GHDSU (30+ in R4)
@@ -50,18 +62,6 @@ goal 5 x 3 at 130, drop to 125 if shoulders flare
 10:00  S3  130 lb x 3 // head through early
 12:00  S4  130 lb x 3 // ribs down, no back arch
 14:00  S5  130 lb x 3 // last set
----
-# Deadlift 2RM build, dead stop reps, 12:00 cap · target 365
-cap 12:00
-goal 2 @ 365, 385 if 365 moves fast
-1:00  Ramp  185 lb x 3 // dead stop, reset each rep
-2:30  Ramp  235 lb x 2 // brace, slack out of bar
-4:00  Build  275 lb x 2 // push the floor away
-5:30  Build  315 lb x 2 // lats tight, bar on legs
-7:00  Build  345 lb x 2 // full reset on the floor
-9:00  Target  365 lb x 2 // the 2RM target
-11:00  Stretch  385 lb x 2 // only if 365 was fast; else 375
-12:00  Done  Cap // last attempt must start by here
 ---
 # AMRAP 12 · 200m ski / 10 pushups / 3 RMU · 2:20 rounds
 cap 12:00
