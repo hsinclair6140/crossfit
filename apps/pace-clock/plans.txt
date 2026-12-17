@@ -4,11 +4,11 @@
 # Echo 50 / rest 3:00 / 40 / rest 2:00 / 30 · for total time · hard and fast
 cap 12:00
 goal finish by 11:05 (work ~6:05)
-2:40  Echo  50 cal // ~19 cal/min, hard from the first pedal
+2:40  Echo  50 cal @ 75-76 RPM // hard from the first pedal
 5:40  Rest  3:00 rest // feet off, breathe
-7:40  Echo  40 cal // ~20 cal/min, match or beat the first
+7:40  Echo  40 cal @ 77 RPM // match or beat the first
 9:40  Rest  2:00 rest // get back on at 9:40
-11:05  Echo  30 cal // ~22 cal/min, all out, make it hurt
+11:05  Echo  30 cal @ 80+ RPM // all out, make it hurt
 ---
 # Deadlift 2RM build, dead stop reps, 12:00 cap · target 365
 cap 12:00
