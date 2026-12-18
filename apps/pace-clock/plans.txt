@@ -1,19 +1,23 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
-# Snatch EMOM 10 · 1 rep, 2 s pause in the catch · 145 to 165
-cap 10:00
+# Snatch ramp + EMOM 10 · 1 rep, 2 s pause in the catch · 145 to 165
+cap 14:00
 goal 10/10 makes, build to 165 (85%)
-1:00  Min1  145 lb x 1, 2 s pause // bar close off the floor
-2:00  Min2  145 lb x 1, 2 s pause // slow first pull
-3:00  Min3  150 lb x 1, 2 s pause // bar close off the floor
-4:00  Min4  150 lb x 1, 2 s pause // explosive at the hip
-5:00  Min5  155 lb x 1, 2 s pause // bar close off the floor
-6:00  Min6  155 lb x 1, 2 s pause // hips to the bar
-7:00  Min7  160 lb x 1, 2 s pause // bar close off the floor
-8:00  Min8  160 lb x 1, 2 s pause // slow first pull
-9:00  Min9  165 lb x 1, 2 s pause // bar close off the floor
-10:00  Min10  165 lb x 1, 2 s pause // explosive at the hip
+1:00  Ramp  95 lb x 3 // pause in the catch
+2:00  Ramp  115 lb x 2 // bar close
+3:00  Ramp  125 lb x 1, 2 s pause // smooth
+4:00  Ramp  135 lb x 1, 2 s pause // EMOM starts next
+5:00  Min1  145 lb x 1, 2 s pause // bar close off the floor
+6:00  Min2  145 lb x 1, 2 s pause // slow first pull
+7:00  Min3  150 lb x 1, 2 s pause // bar close off the floor
+8:00  Min4  150 lb x 1, 2 s pause // explosive at the hip
+9:00  Min5  155 lb x 1, 2 s pause // bar close off the floor
+10:00  Min6  155 lb x 1, 2 s pause // hips to the bar
+11:00  Min7  160 lb x 1, 2 s pause // bar close off the floor
+12:00  Min8  160 lb x 1, 2 s pause // slow first pull
+13:00  Min9  165 lb x 1, 2 s pause // bar close off the floor
+14:00  Min10  165 lb x 1, 2 s pause // explosive at the hip
 ---
 # Echo 50 / rest 3:00 / 40 / rest 2:00 / 30 · for total time · hard and fast
 cap 12:00
