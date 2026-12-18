@@ -61,7 +61,7 @@
     "category": "Engine",
     "maxUB": null,
     "movement": "Echo bike",
-    "notes": "Cadence (Heath, Dec 2026): 57 RPM = low effort, 67 RPM = moderate (holds a long time), 80 RPM = intense, 15 cal in ~40 s (22.5 cal/min). Cal rate scales ~RPM^3: ~75 RPM = 19 cal/min, ~77 RPM = 20. Older: 20 min max 306 cal, 15.3/min (Nov 2024).",
+    "notes": "Cadence (Heath, Dec 2026): 57 RPM = low effort, 67 RPM = moderate (holds a long time), ~76 RPM = hard (50 cal in ~2:20, 12/17), 80 RPM = intense, 15 cal in ~40 s. Legs fade to ~70 RPM on a second hard effort. Older: 20 min max 306 cal, 15.3/min (Nov 2024).",
     "order": 2,
     "setPlan": "",
     "tiers": {
@@ -70,8 +70,8 @@
         "value": 11
       },
       "hard": {
-        "source": "estimated",
-        "value": 18
+        "source": "stated",
+        "value": 21
       },
       "moderate": {
         "source": "derived",
@@ -83,7 +83,7 @@
       }
     },
     "unit": "cal/min",
-    "updated": "2026-12-17",
+    "updated": "2026-12-18",
     "id": "echo-bike"
   },
   {
