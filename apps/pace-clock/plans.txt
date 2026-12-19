@@ -1,6 +1,34 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
+# EMOM 20 · cleans 175 / DB step-overs / row / devil's press
+cap 24:00
+goal 20/20 minutes, 15+ s rest each minute
+1:00  Ramp  95 lb x 3 // load at the knee
+2:00  Ramp  115 lb x 2 // straight up, big shrug
+3:00  Ramp  135 lb x 1 // big leg drive
+4:00  Ramp  155 lb x 1 // EMOM starts next
+5:00  Clean1  3 squat cleans @ 175 lb // quick singles, done by :20
+6:00  StepOver1  10 DB box step-overs 2x50 lb // 24 in, done by :45
+7:00  Row1  14 cal row // ~20 cal/min, done by :45
+8:00  Devil1  6 devil's press 2x50 lb // steady, done by :35
+9:00  Clean2  3 squat cleans @ 175 lb // quick singles, done by :20
+10:00  StepOver2  10 DB box step-overs 2x50 lb // 24 in, done by :45
+11:00  Row2  14 cal row // ~20 cal/min, done by :45
+12:00  Devil2  6 devil's press 2x50 lb // steady, done by :35
+13:00  Clean3  3 squat cleans @ 175 lb // quick singles, done by :20
+14:00  StepOver3  10 DB box step-overs 2x50 lb // 24 in, done by :45
+15:00  Row3  14 cal row // ~20 cal/min, done by :45
+16:00  Devil3  6 devil's press 2x50 lb // steady, done by :35
+17:00  Clean4  3 squat cleans @ 175 lb // quick singles, done by :20
+18:00  StepOver4  10 DB box step-overs 2x50 lb // 24 in, done by :45
+19:00  Row4  14 cal row // ~20 cal/min, done by :45
+20:00  Devil4  6 devil's press 2x50 lb // steady, done by :35
+21:00  Clean5  3 squat cleans @ 175 lb // quick singles, done by :20
+22:00  StepOver5  10 DB box step-overs 2x50 lb // 24 in, done by :45
+23:00  Row5  14 cal row // ~20 cal/min, done by :45
+24:00  Devil5  6 devil's press 2x50 lb // steady, done by :35
+---
 # Snatch ramp + EMOM 10 · 1 rep, 2 s pause in the catch · 145 to 165
 cap 14:00
 goal 10/10 makes, build to 165 (85%)
