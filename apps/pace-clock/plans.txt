@@ -1,6 +1,27 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
+# Clean & split jerk ramp + EMOM 12 · 1 rep @ 215 (88%)
+cap 17:00
+goal 12/12 makes at 215
+1:00  Ramp  110 lb x 3 // load at the knee
+2:00  Ramp  140 lb x 2 // straight up, big shrug
+3:00  Ramp  160 lb x 1 // big leg drive
+4:00  Ramp  185 lb x 1 // eyes up in the dip
+5:00  Ramp  200 lb x 1 // EMOM starts next
+6:00  Min1  1 clean & jerk @ 215 lb // load at the knee
+7:00  Min2  1 clean & jerk @ 215 lb // straight up, big shrug
+8:00  Min3  1 clean & jerk @ 215 lb // big leg drive
+9:00  Min4  1 clean & jerk @ 215 lb // stay behind the line
+10:00  Min5  1 clean & jerk @ 215 lb // eyes up, big chest
+11:00  Min6  1 clean & jerk @ 215 lb // load at the knee
+12:00  Min7  1 clean & jerk @ 215 lb // straight up, big shrug
+13:00  Min8  1 clean & jerk @ 215 lb // big leg drive
+14:00  Min9  1 clean & jerk @ 215 lb // stay behind the line
+15:00  Min10  1 clean & jerk @ 215 lb // eyes up, big chest
+16:00  Min11  1 clean & jerk @ 215 lb // load at the knee
+17:00  Min12  1 clean & jerk @ 215 lb // straight up, big shrug
+---
 # EMOM 20 · cleans 175 / DB step-overs / row / devil's press
 cap 24:00
 goal 20/20 minutes, 15+ s rest each minute
