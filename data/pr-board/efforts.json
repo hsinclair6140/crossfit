@@ -1294,5 +1294,29 @@
     "source": "JAK 2026 C1 W6",
     "unit": "lb",
     "id": "e-2026-12-17-dl2"
+  },
+  {
+    "better": "higher",
+    "date": "2026-12-22",
+    "kind": "lift",
+    "movement": "Bench press",
+    "note": "Max reps @ 215 (JAK C1 W7 Mon). Best bench since surgery.",
+    "rm": 2,
+    "score": 215,
+    "source": "JAK 2026 C1 W7",
+    "unit": "lb",
+    "id": "e-2026-12-22-bench2"
+  },
+  {
+    "better": "higher",
+    "date": "2026-12-22",
+    "kind": "lift",
+    "movement": "Bench press",
+    "note": "Max reps @ 205 right after 215x2. Ties all-time 5RM (205, Nov 2024 and Jul 2025); up from 195 on 11/3.",
+    "rm": 5,
+    "score": 205,
+    "source": "JAK 2026 C1 W7",
+    "unit": "lb",
+    "id": "e-2026-12-22-bench5"
   }
 ]
