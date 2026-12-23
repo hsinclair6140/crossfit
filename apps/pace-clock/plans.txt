@@ -1,6 +1,27 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
+# C) 3 sets: 25 DU / 5 strict PU / 4 UB BMU / rest 0:15 / max UB RMU · every 3:00
+cap 7:20
+goal 3+ UB RMU each set
+0:15  DU1  25 double-unders // unbroken, relaxed
+0:35  PU1  5 strict pull-ups // smooth, don't grind
+0:50  BMU1  4 UB bar muscle-ups // tight, no misses
+1:05  Rest1  rest 0:15 // chalk, walk to rings
+1:25  RMU1  max UB ring muscle-ups // big arch, belly button to floor
+3:00  Reset1  rest // next set at 3:00
+3:15  DU2  25 double-unders // unbroken, relaxed
+3:35  PU2  5 strict pull-ups // smooth, don't grind
+3:50  BMU2  4 UB bar muscle-ups // tight, no misses
+4:05  Rest2  rest 0:15 // chalk, walk to rings
+4:25  RMU2  max UB ring muscle-ups // big arch, belly button to floor
+6:00  Reset2  rest // next set at 6:00
+6:15  DU3  25 double-unders // unbroken, relaxed
+6:35  PU3  5 strict pull-ups // smooth, don't grind
+6:50  BMU3  4 UB bar muscle-ups // tight, no misses
+7:05  Rest3  rest 0:15 // chalk, walk to rings
+7:25  RMU3  max UB ring muscle-ups // big arch, belly button to floor
+---
 # Clean & split jerk ramp + EMOM 12 · 1 rep @ 215 (88%)
 cap 17:00
 goal 12/12 makes at 215
