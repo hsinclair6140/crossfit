@@ -1,6 +1,20 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
+# A) Strict press from forehead ramp + 5 x 2 @ 135 (87%) · sets every 3:00
+cap 20:30
+goal 5 x 2 at 135, ribs tucked
+1:00  Ramp  65 lb x 3 // jerk to lockout, slow lower
+2:00  Ramp  95 lb x 2 // head through early
+3:00  Ramp  105 lb x 1 // tuck ribs, squeeze glutes
+4:30  Ramp  115 lb x 1 // slow to forehead
+6:00  Ramp  125 lb x 1 // rest, first set at 8:30
+8:30  Set1  135 lb x 2 // jerk, slow lower, press from forehead
+11:30  Set2  135 lb x 2 // tuck ribs, hips under the bar
+14:30  Set3  135 lb x 2 // head through early
+17:30  Set4  135 lb x 2 // 140 lb if 135 flew
+20:30  Set5  135 lb x 2 // 140 lb if 135 flew
+---
 # C) 3 sets: 25 DU / 5 strict PU / 4 UB BMU / rest 0:15 / max UB RMU · every 3:00
 cap 7:20
 goal 3+ UB RMU each set
