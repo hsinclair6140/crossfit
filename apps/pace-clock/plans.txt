@@ -1,6 +1,21 @@
 # Live plans for the Pace Clock. Separate plans with a line of ---. The first plan loads by default.
 # Editing this file updates the clock within seconds; no Pages rebuild needed.
 ---
+# B) Back squat ramp + 6 x 6 @ 235 · sets every 2:30
+cap 19:30
+goal 6 x 6 at 235, all reps
+1:00  Ramp  115 lb x 3 // brace, sit tall
+2:00  Ramp  155 lb x 2 // knees out
+3:00  Ramp  185 lb x 1 // big breath, tight back
+4:00  Ramp  205 lb x 1 // drive up hard
+5:00  Ramp  215 lb x 1 // rest, first set at 7:00
+7:00  Set1  235 lb x 6 // brace every rep
+9:30  Set2  235 lb x 6 // steady tempo, no rush
+12:00  Set3  235 lb x 6 // knees out, chest up
+14:30  Set4  235 lb x 6 // breathe at the top
+17:00  Set5  235 lb x 6 // drive out of the hole
+19:30  Set6  235 lb x 6 // last one, finish strong
+---
 # A) Strict press from forehead ramp + 5 x 2 @ 135 (87%) · sets every 3:00
 cap 20:30
 goal 5 x 2 at 135, ribs tucked
