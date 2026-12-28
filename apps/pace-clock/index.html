@@ -274,6 +274,7 @@ function planFromHash(){const m=location.hash.match(/plan=([A-Za-z0-9_-]+)/);if(
   try{const t=b64u.dec(m[1]).trim();if(parse(t).errs.length)return null;
     saved=[t,...saved.filter(x=>x!==t)].slice(0,20);persist();history.replaceState(null,'',location.pathname+location.search);return t}catch(e){return null}}
 
+let off=0; // Back/Skip shift the plan, never the clock
 let P, running=false, startAt=0, pausedAt=0, pre=0, actual=[], lastIdx=-1, timer=null, wake=null, beeped={};
 function loadPlan(text){
   P=parse(text).plan; activeText=text; try{localStorage.setItem('paceclock.active.v9',text)}catch(e){}
@@ -290,11 +291,11 @@ const elapsed=()=>running?(Date.now()-startAt)/1000:pausedAt;
 function planIdx(e){const i=P.segs.findIndex(s=>s.t>e);return i===-1?P.segs.length:i}
 
 function render(){
-  const e=elapsed();
+  const e=elapsed(),pe=e-off;
   if(pre>0){$('clock').firstChild.nodeValue=String(Math.ceil(pre));$('clock').classList.add('pre');$('clockSub').textContent='get ready';}
   else{$('clock').classList.remove('pre');$('clock').firstChild.nodeValue=fmt(e);
     $('clockSub').textContent=running?`${fmt(P.cap-e)} left`:(e>0?'paused':'ready');}
-  const i=planIdx(e);
+  const i=planIdx(pe);
   if(i>=P.segs.length||e>=P.cap){
     $('grp').textContent='Done';$('move').textContent=e>=P.cap?'Time!':'Plan complete';
     $('cue').textContent=e>=P.cap?'Stop and count your reps.':'Ahead of plan. Keep moving until the cap.';
@@ -302,8 +303,8 @@ function render(){
   } else {
     const s=P.segs[i],st=i?P.segs[i-1].t:0;
     $('grp').textContent=s.grp;$('move').textContent=s.label;$('cue').textContent=s.cue;
-    $('barFill').style.width=Math.min(100,(e-st)/(s.t-st)*100)+'%';
-    $('target').textContent=fmt(s.t);$('left').textContent=(e>0||running)?fmt(s.t-e)+' left':fmt(s.t-st)+' for this piece';
+    $('barFill').style.width=Math.max(0,Math.min(100,(pe-st)/(s.t-st)*100))+'%';
+    $('target').textContent=fmt(Math.min(P.cap,s.t+off));$('left').textContent=(e>0||running)?fmt(s.t-pe)+' left':fmt(s.t-st)+' for this piece';
     const n=P.segs[i+1];$('next').textContent=n?`${n.grp} · ${n.label}`:'Time cap';
   }
   if(running&&pre<=0){
@@ -319,7 +320,7 @@ function render(){
 }
 
 function markList(){
-  const e=elapsed(),i=planIdx(e);
+  const e=elapsed(),i=planIdx(e-off);
   $('splits').innerHTML='<li class="head"><span>Grp</span><span>Movement</span><span class="num">Plan</span><span class="num">You</span><span class="num">±</span></li>'+
   P.segs.map((s,k)=>{const a=actual[k];const d=a!=null?a-s.t:null;
     return `<li class="${k===i&&(running||e>0)?'cur':''} ${a!=null?'done':''}"><span class="grp">${s.grp}</span><span class="lbl">${esc(s.label)}</span><span class="num">${fmt(s.t)}</span><span class="num">${a!=null?fmt(a):''}</span><span class="num ${d>1?'pos':d<-1?'neg':''}">${d!=null?fmtD(d):''}</span></li>`}).join('');
@@ -397,24 +398,18 @@ function afterStart(){$('go').disabled=false;$('go').textContent='Pause';$('spli
   clearInterval(timer);timer=setInterval(render,100);markList();render()}
 function stop(finished){if(!running)return;pausedAt=elapsed();running=false;clearInterval(timer);keepAwake();
   $('go').textContent=finished?'Done':'Resume';$('go').disabled=!!finished;$('split').disabled=true;render();markList()}
-function doReset(){running=false;clearInterval(timer);pausedAt=0;pre=0;actual=[];lastIdx=-1;beeped={};keepAwake();
+function doReset(){off=0;running=false;clearInterval(timer);pausedAt=0;pre=0;actual=[];lastIdx=-1;beeped={};keepAwake();
   $('go').textContent='Start';$('go').disabled=false;$('split').disabled=true;markList();render()}
 function split(){if(!running||actual.length>=P.segs.length)return;actual.push(elapsed());beep(1300,.06,.2);markList();render()}
 
-// Back / Skip: move the clock to the start of the previous / next piece
+// Back / Skip: move to the previous / next piece. The clock and cap keep real time; only the plan shifts.
 function jumpTo(t){
   if(pre>0||!P)return;
-  t=Math.max(0,Math.min(P.cap,t));
-  if(running)startAt=Date.now()-t*1000;else pausedAt=t;
-  lastIdx=planIdx(t);
-  Object.keys(beeped).forEach(k=>{const n=k==='end'?0:+k.slice(1);if(P.cap-t>n)delete beeped[k]});
-  if(!running&&$('go').disabled){$('go').disabled=false;$('go').textContent=t>0?'Resume':'Start'}
-  else if(!running)$('go').textContent=t>0?'Resume':'Start';
-  if(running&&t>=P.cap){render();return}
+  off=elapsed()-t; lastIdx=planIdx(t);
   keepAwake();markList();render();
 }
-function skip(){const e=elapsed(),i=planIdx(e);if(i>=P.segs.length)return;beep(1040,.08,.2);jumpTo(P.segs[i].t)}
-function back(){const e=elapsed(),i=Math.min(planIdx(e),P.segs.length);
+function skip(){const e=elapsed()-off,i=planIdx(e);if(i>=P.segs.length)return;beep(1040,.08,.2);jumpTo(P.segs[i].t)}
+function back(){const e=elapsed()-off,i=Math.min(planIdx(e),P.segs.length);
   const st=i?P.segs[i-1].t:0;
   // more than 3 s into a piece: restart it; otherwise go to the previous piece
   const tgt=(e-st>3||i===0)?st:(i>1?P.segs[i-2].t:0);
