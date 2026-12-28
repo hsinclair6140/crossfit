@@ -55,6 +55,8 @@ button:focus-visible,textarea:focus-visible{outline:2px solid var(--amber);outli
 .controls{display:grid;grid-template-columns:1fr 2fr 1fr;gap:10px}
 .controls button{border-radius:12px;padding:16px 8px;font-weight:600;font-size:1rem;background:var(--panel);border:1px solid var(--line)}
 .controls .go{background:var(--amber);color:var(--amber-ink);border-color:var(--amber);font-family:var(--display);font-size:1.5rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.controls.nav{grid-template-columns:1fr 1fr;margin-top:-4px}
+.controls.nav button{padding:12px 8px}
 .controls button:disabled{opacity:.35;cursor:default}
 .hint{text-align:center;color:var(--dim);font-size:.78rem;margin:-4px 0 0}
 .awake{cursor:pointer;text-align:center;font-size:.78rem;margin:-8px 0 0;color:var(--dim)}
@@ -113,6 +115,10 @@ textarea{width:100%;min-height:200px;background:var(--ground);color:var(--chalk)
     <button id="reset">Reset</button>
     <button class="go" id="go">Start</button>
     <button id="split" disabled>Split</button>
+  </div>
+  <div class="controls nav">
+    <button id="back">&#9664; Back</button>
+    <button id="skip">Skip &#9654;</button>
   </div>
   <p class="hint">Space = Split · 5-second countdown with beeps</p>
   <p class="awake" id="awake">Screen dimming? Tap here for sound-on keep-awake (pauses music)</p>
@@ -394,6 +400,27 @@ function stop(finished){if(!running)return;pausedAt=elapsed();running=false;clea
 function doReset(){running=false;clearInterval(timer);pausedAt=0;pre=0;actual=[];lastIdx=-1;beeped={};keepAwake();
   $('go').textContent='Start';$('go').disabled=false;$('split').disabled=true;markList();render()}
 function split(){if(!running||actual.length>=P.segs.length)return;actual.push(elapsed());beep(1300,.06,.2);markList();render()}
+
+// Back / Skip: move the clock to the start of the previous / next piece
+function jumpTo(t){
+  if(pre>0||!P)return;
+  t=Math.max(0,Math.min(P.cap,t));
+  if(running)startAt=Date.now()-t*1000;else pausedAt=t;
+  lastIdx=planIdx(t);
+  Object.keys(beeped).forEach(k=>{const n=k==='end'?0:+k.slice(1);if(P.cap-t>n)delete beeped[k]});
+  if(!running&&$('go').disabled){$('go').disabled=false;$('go').textContent=t>0?'Resume':'Start'}
+  else if(!running)$('go').textContent=t>0?'Resume':'Start';
+  if(running&&t>=P.cap){render();return}
+  keepAwake();markList();render();
+}
+function skip(){const e=elapsed(),i=planIdx(e);if(i>=P.segs.length)return;beep(1040,.08,.2);jumpTo(P.segs[i].t)}
+function back(){const e=elapsed(),i=Math.min(planIdx(e),P.segs.length);
+  const st=i?P.segs[i-1].t:0;
+  // more than 3 s into a piece: restart it; otherwise go to the previous piece
+  const tgt=(e-st>3||i===0)?st:(i>1?P.segs[i-2].t:0);
+  beep(780,.08,.2);jumpTo(tgt)}
+$('skip').onclick=skip;
+$('back').onclick=back;
 
 $('go').onclick=()=>running?stop(false):start();
 $('reset').onclick=doReset;
